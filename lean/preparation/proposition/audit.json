@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "seed",
+      "conclusion": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "definitions": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "nonvacuity": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "quantifiers": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "scope_and_credit": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "total",
+      "conclusion": "The recurrence uses the sum of the entire stored prefix. Prepending the most recent term reverses list order without changing its sum.",
+      "definitions": "The recurrence uses the sum of the entire stored prefix. Prepending the most recent term reverses list order without changing its sum.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The recurrence uses the sum of the entire stored prefix. Prepending the most recent term reverses list order without changing its sum.",
+      "nonvacuity": "The recurrence uses the sum of the entire stored prefix. Prepending the most recent term reverses list order without changing its sum.",
+      "quantifiers": "The recurrence uses the sum of the entire stored prefix. Prepending the most recent term reverses list order without changing its sum.",
+      "scope_and_credit": "The recurrence uses the sum of the entire stored prefix. Prepending the most recent term reverses list order without changing its sum. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning.",
+      "clause": "residues",
+      "conclusion": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning.",
+      "definitions": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning.",
+      "nonvacuity": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning.",
+      "quantifiers": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning.",
+      "scope_and_credit": "The positive test integer may equal the sum. That endpoint passes exactly when the sum is one. Natural-number coprimality has the source meaning. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "minimum",
+      "conclusion": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness.",
+      "definitions": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness.",
+      "nonvacuity": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness.",
+      "quantifiers": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness.",
+      "scope_and_credit": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "unused",
+      "conclusion": "Membership in the stored finite list excludes every earlier term, including the seed. Reversing the list order does not change membership.",
+      "definitions": "Membership in the stored finite list excludes every earlier term, including the seed. Reversing the list order does not change membership.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "Membership in the stored finite list excludes every earlier term, including the seed. Reversing the list order does not change membership.",
+      "nonvacuity": "Membership in the stored finite list excludes every earlier term, including the seed. Reversing the list order does not change membership.",
+      "quantifiers": "Membership in the stored finite list excludes every earlier term, including the seed. Reversing the list order does not change membership.",
+      "scope_and_credit": "Membership in the stored finite list excludes every earlier term, including the seed. Reversing the list order does not change membership. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "test",
+      "conclusion": "The original condition checks coprimality with every test residue. The upper bound applies to the residue and does not restrict the candidate.",
+      "definitions": "The original condition checks coprimality with every test residue. The upper bound applies to the residue and does not restrict the candidate.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The original condition checks coprimality with every test residue. The upper bound applies to the residue and does not restrict the candidate.",
+      "nonvacuity": "The original condition checks coprimality with every test residue. The upper bound applies to the residue and does not restrict the candidate.",
+      "quantifiers": "The original condition checks coprimality with every test residue. The upper bound applies to the residue and does not restrict the candidate.",
+      "scope_and_credit": "The original condition checks coprimality with every test residue. The upper bound applies to the residue and does not restrict the candidate. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "update",
+      "conclusion": "The list stores one additional element at each step. The head of the list of length n is the term at the corresponding positive index.",
+      "definitions": "The list stores one additional element at each step. The head of the list of length n is the term at the corresponding positive index.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The list stores one additional element at each step. The head of the list of length n is the term at the corresponding positive index.",
+      "nonvacuity": "The list stores one additional element at each step. The head of the list of length n is the term at the corresponding positive index.",
+      "quantifiers": "The list stores one additional element at each step. The head of the list of length n is the term at the corresponding positive index.",
+      "scope_and_credit": "The list stores one additional element at each step. The head of the list of length n is the term at the corresponding positive index. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain.",
+      "clause": "positive",
+      "conclusion": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain.",
+      "definitions": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain.",
+      "nonvacuity": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain.",
+      "quantifiers": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain.",
+      "scope_and_credit": "Positivity holds at the first term and is required for every later candidate. The index-zero implementation value is outside the stated domain. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "range",
+      "conclusion": "The question ranges over every target positive integer, without a cap on either the value sought or the index at which it should occur.",
+      "definitions": "The question ranges over every target positive integer, without a cap on either the value sought or the index at which it should occur.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "The infimum of the nonempty set of eligible natural numbers selects the least candidate. A prime larger than the prefix sum supplies nonemptiness.",
+      "nonvacuity": "The question ranges over every target positive integer, without a cap on either the value sought or the index at which it should occur.",
+      "quantifiers": "The question ranges over every target positive integer, without a cap on either the value sought or the index at which it should occur.",
+      "scope_and_credit": "The question ranges over every target positive integer, without a cap on either the value sought or the index at which it should occur. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique seed is one and the zero-length list is an implementation boundary outside positive source indices.",
+      "clause": "unique",
+      "conclusion": "A unique positive index requires existence for every positive integer and prohibits repeats. Both directions of the characterization are present.",
+      "definitions": "A unique positive index requires existence for every positive integer and prohibits repeats. Both directions of the characterization are present.",
+      "dependencies": "The frozen Lean statement uses the natural order and coprimality, list recursion and the stipulated source rule. The table inspection and separate candidate-set proof do not appear as hypotheses.",
+      "hypotheses": "A unique positive index requires existence for every positive integer and prohibits repeats. Both directions of the characterization are present.",
+      "nonvacuity": "A unique positive index requires existence for every positive integer and prohibits repeats. Both directions of the characterization are present.",
+      "quantifiers": "A unique positive index requires existence for every positive integer and prohibits repeats. Both directions of the characterization are present.",
+      "scope_and_credit": "A unique positive index requires existence for every positive integer and prohibits repeats. Both directions of the characterization are present. The assigned source locator gives the exact rule, question or alternative description and records its original credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "067b70f2dc48b5bae063253e53f99c0ea1052d225cd6b57c11016d018b5c4e30",
+  "repository": "lean4human/L4H-20261227-041230-4A3D-QuetFullSumCoprimePermutation",
+  "reviewer_operation": "site-review-1lMKk7FPe3kj6VWHg6PH35SSSZlHD98ESv82dY99UbU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line six asks whether every positive integer occurs. The earliest archive already records the question attributed to Leroy Quet. The target also includes positivity and uniqueness. Positivity is built into selection, and never using a prior term gives uniqueness. The finite table leaves existence for all positive integers open. The mapped clauses cover the seed, membership and sum of the previous terms, eligibility, minimality and the complete outcome asserted by this point.",
+  "source_digest": "fdf270ecaac34ed41c5bc8686e4242101e72a715a0bbb41455a9ba59aa79efa9",
+  "target_id": "proposition"
+}

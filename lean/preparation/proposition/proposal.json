@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a(1)=1",
+      "id": "seed",
+      "lean_fragment": "| 1 => [1]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "sum{k=1 to n-1} a(k)",
+      "id": "total",
+      "lean_fragment": "let s := xs.sum",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "every positive integer <= and coprime to",
+      "id": "residues",
+      "lean_fragment": "1 ≤ r ∧ r ≤ s ∧ Nat.Coprime r s",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "smallest positive integer",
+      "id": "minimum",
+      "lean_fragment": "sInf {k : ℕ | 1 ≤ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not occurring earlier in the sequence",
+      "id": "unused",
+      "lean_fragment": "k ∉ xs",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is also coprime to a(n)",
+      "id": "test",
+      "lean_fragment": "∀ r : ℕ, quetTest s r → Nat.Coprime r k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) =",
+      "id": "update",
+      "lean_fragment": "quetNext xs :: xs",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive integers",
+      "id": "positive",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n → 1 ≤ quetTerm n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "permutation of the positive integers",
+      "id": "range",
+      "lean_fragment": "∀ k : ℕ, 1 ≤ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a permutation",
+      "id": "unique",
+      "lean_fragment": "∃! n : ℕ, 1 ≤ n ∧ quetTerm n = k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-66483290733938822c0be036550b60b2bad210f3",
+  "reading": {
+    "en": {
+      "contribution": "Decide whether every positive integer occurs exactly once under the rule using the sum of all earlier terms.",
+      "credit": "Leroy Quet posed the permutation question in December 2006. Ray Chandler extended the table. Michael De Vlieger later supplied a prime factor rule and a longer table.",
+      "motivation": "Thirty-four is missing from the printed table. It finally appears in position one hundred and fifteen. Can the changing test keep an unused number out forever?",
+      "statement": "Does Quet’s sequence using the reduced residues of $\\sum_{i=1}^{n-1}a(i)$ give a permutation of the positive integers? That is, are all $a(n)$ positive for $n\\ge1$, with exactly one $n\\ge1$ satisfying $a(n)=k$ for each positive integer $k$?",
+      "title": "Does Quet’s coprimality test using the full running sum give a permutation?"
+    },
+    "zh": {
+      "contribution": "判断用此前全部项之和选数时，每个正整数能否恰好出现一次。",
+      "credit": "Leroy Quet 于 2006 年 12 月提出排列问题。Ray Chandler 扩充数表。Michael De Vlieger 后来给出了素因子规则和更长的表。",
+      "motivation": "原表没有三十四。它一直等到第一百一十五项才出现。随着检验条件不断变化，会不会有个数永远选不到？",
+      "statement": "Quet 根据 $\\sum_{i=1}^{n-1}a(i)$ 的简化剩余系选数，得到的数列是正整数的一个排列吗？即是否对每个 $n\\ge1$ 都有 $a(n)>0$，且对每个正整数 $k$ 恰有一个下标 $n\\ge1$ 满足 $a(n)=k$？",
+      "title": "Quet 用全部已有项之和检验互素性的规则能生成正整数排列吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-041230-4A3D-QuetFullSumCoprimePermutation",
+  "review_scope": {
+    "boundary_cases": "The seed is included. Position zero and value zero are excluded. No upper bound is put on a witness position.",
+    "correspondence": {
+      "conclusion": "The map from positive indices to terms is a bijection onto the positive integers.",
+      "correspondence": "Every update adds all earlier terms to form one sum. The test interval is inclusive and coprimality with the sum selects exactly the required numbers. The candidate is positive, unused anywhere and coprime to each test number. A prime above the sum and all earlier entries qualifies, so the natural infimum selects the least eligible value. Prepending it makes it the head at the new length. The default head is never used at positive lengths. The first conjunct states positivity. For each positive value the second asks for a unique positive preimage. No assumption of coverage or injectivity occurs in the input.",
+      "definitions": "All term indices and candidates are positive integers. The list for a prefix contains all its entries in reverse order. Its sum includes every earlier entry once. The test numbers are positive and bounded by that sum, while a candidate may exceed it.",
+      "hypotheses": "Start with $a(1)=1$. At every integer $n\\ge2$ form the sum of all preceding terms and its reduced residues\n$$s=\\sum_{i=1}^{n-1}a(i),\\qquad R(s)=\\{r\\in\\mathbb Z:1\\le r\\le s,\\ \\gcd(r,s)=1\\}.$$\nLet $a(n)$ be the least positive integer $k$ absent from $a(1),\\ldots,a(n-1)$ such that $\\gcd(r,k)=1$ for every $r\\in R(s)$. Only $r$ is bounded by $s$. The candidate $k$ may share factors with $s$. A prime larger than $s$ is always available.",
+      "reviewer": "site-review-1lMKk7FPe3kj6VWHg6PH35SSSZlHD98ESv82dY99UbU",
+      "scope": "The seed is included. Position zero and value zero are excluded. No upper bound is put on a witness position.",
+      "source_statement": "Does Quet’s sequence using the reduced residues of $\\sum_{i=1}^{n-1}a(i)$ give a permutation of the positive integers? That is, are all $a(n)$ positive for $n\\ge1$, with exactly one $n\\ge1$ satisfying $a(n)=k$ for each positive integer $k$?"
+    },
+    "dependencies": "Natural numbers, coprimality, addition, finite lists, membership, recursion, infimum of a nonempty set of natural numbers, least elements, prime divisors and existence of arbitrarily large primes.",
+    "domains": "All term indices and candidates are positive integers. The list for a prefix contains all its entries in reverse order. Its sum includes every earlier entry once. The test numbers are positive and bounded by that sum, while a candidate may exceed it.",
+    "nonvacuity": "The sequence begins with the first five positive integers followed by nine. A decision is required even for integers not yet seen in the extended table.",
+    "preparer": "site-publication-66483290733938822c0be036550b60b2bad210f3",
+    "reviewer": "site-review-1lMKk7FPe3kj6VWHg6PH35SSSZlHD98ESv82dY99UbU",
+    "source_sha256": "fdf270ecaac34ed41c5bc8686e4242101e72a715a0bbb41455a9ba59aa79efa9",
+    "target_digest": "a07ea8384ab465707d956c7bc03e4dc55c8a1b9483881db219e406b0ca1329f2"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Leroy Quet"
+    ],
+    "locator": "Leroy Quet, OEIS A124652, revision sixteen, lines five and six, full sum rule and permutation question.",
+    "path": "README.md",
+    "prior_credit": "Leroy Quet posed the permutation question in December 2006. Ray Chandler extended the table. Michael De Vlieger later supplied a prime factor rule and a longer table.",
+    "revision": "66483290733938822c0be036550b60b2bad210f3",
+    "sha256": "fdf270ecaac34ed41c5bc8686e4242101e72a715a0bbb41455a9ba59aa79efa9"
+  },
+  "source_digest": "fdf270ecaac34ed41c5bc8686e4242101e72a715a0bbb41455a9ba59aa79efa9",
+  "sources": {
+    "README.md": {
+      "sha256": "fdf270ecaac34ed41c5bc8686e4242101e72a715a0bbb41455a9ba59aa79efa9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.GCD.Basic\nimport Mathlib.Order.Lattice.Nat\n\ndef quetTest (s r : ℕ) : Prop :=\n  1 ≤ r ∧ r ≤ s ∧ Nat.Coprime r s\n\nnoncomputable def quetNext (xs : List ℕ) : ℕ :=\n  let s := xs.sum\n  sInf {k : ℕ | 1 ≤ k ∧ k ∉ xs ∧ ∀ r : ℕ, quetTest s r → Nat.Coprime r k}\n\nnoncomputable def quetPrefix : ℕ → List ℕ\n  | 0 => []\n  | 1 => [1]\n  | n + 2 =>\n    let xs := quetPrefix (n + 1)\n    quetNext xs :: xs\n\nnoncomputable def quetTerm (n : ℕ) : ℕ :=\n  (quetPrefix n).headD 0\n\ndef wishpool_target_prop : Prop :=\n  (∀ n : ℕ, 1 ≤ n → 1 ≤ quetTerm n) ∧\n    ∀ k : ℕ, 1 ≤ k → ∃! n : ℕ, 1 ≤ n ∧ quetTerm n = k\n",
+    "state": "preparing",
+    "target_digest": "a07ea8384ab465707d956c7bc03e4dc55c8a1b9483881db219e406b0ca1329f2"
+  },
+  "target_id": "proposition"
+}
